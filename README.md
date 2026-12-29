@@ -1,44 +1,36 @@
-#push _swap
-
-*This project has been created as part of the 42 curriculum by mchakir.*
+*This project has been created as part of the 42 curriculum by amerkht.*
 
 #Push_swap
+##Description
 
-			##Description
-
-`Push_swap` is an algorithm -
+Push_swap is an algorithm -
 		focused project where the objective is to sort a sequence of integers using two stacks(Stack A and Stack B) and
 	a restricted set of operations
-		.
 
-	The purpose of this project is to deepen understanding of algorithmic complexity and sorting strategies.Unlike traditional sorting methods(such as Bubble Sort) that directly swap elements inside an array,
-	this project requires manipulating linked stack structures through specific operations like `push`,
-		`swap`, and `rotate`.The real difficulty is not only sorting correctly,
-	but doing so with the smallest possible number of operations in order to meet strict evaluation limits
-		.
+The purpose of this project is to deepen understanding of algorithmic complexity and sorting strategies.Unlike traditional sorting methods(such as Bubble Sort) that directly swap elements inside an array,
+this project requires manipulating linked stack structures through specific operations like `push`,
+	`swap`, and `rotate`.The real difficulty is not only sorting correctly,
+but doing so with the smallest possible number of operations in order to meet strict evaluation limits
 
-	##Instructions
+##Instructions
 
-	A `Makefile` is included to compile all source files(parsing,
-		stack handling, and sorting logic) into an executable named `push_swap`.
+A Makefile  is included to compile all source files(parsing,
+	stack handling, and sorting logic) into an executable named `push_swap`.
+## #Compilation
 
-	## #Compilation
-
-	To build the project,
-	run the following command in the root directory :
+To build the project,
+run the following command in the root directory :
 
 ```Bash make
 ```
 
-	## #Usage Example
+## #Usage Example
 
-	Execute the program by passing a list of integers as arguments.The program will print the sequence of operations needed to sort them
-		.
+Execute the program by passing a list of integers as arguments.The program will print the sequence of operations needed to sort them
 
-```bash
 #Example
-		./
-	push_swap 2 1 3 6 5 8
+```bash
+./push_swap 2 1 3 6 5 8
 
 #Output:
 #sa
@@ -48,7 +40,7 @@
 #...
 ```
 
-	You may also provide the numbers as a single quoted string :
+You may also provide the numbers as a single quoted string :
 
 ```Bash./
 	push_swap "2 1 3 6 5 8"
